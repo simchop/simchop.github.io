@@ -18,7 +18,7 @@ meta:
   - label: Stage reached
     value: Beta
 images:
-  - src: cookup-landing.jpg
+  - src: cookup-landing-page.jpg
     alt: "CookUp landing page headed From my kitchen to yours, with portraits of chefs in their kitchens"
     caption: "The CookUp landing page: a community of food enthusiasts who can teach, learn and share their food stories."
   - src: cookup-classes.jpg
