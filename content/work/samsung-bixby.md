@@ -49,3 +49,5 @@ The research looked at human–AI trust and computer-mediated communication, and
 - **Bixby:** I translated research into design decisions within sprint cycles for Bixby's integration into Samsung phones as a context-aware assistant.
 - **House robots:** [TODO]
 - **Car assistant:** [TODO]
+- **Press:** [A New Way to Interact with Your Phone: Bixby, the Galaxy S8 Intelligent Interface](https://news.samsung.com/global/a-new-way-to-interact-with-your-phone-bixby-the-galaxy-s8-intelligent-interface), Samsung Global Newsroom, March 2017
+- **Press:** [Hello India! Bixby Goes Live Today](https://news.samsung.com/in/hello-india-bixby-goes-live-today), Samsung Newsroom India, September 2017. Bixby's voice capabilities for Indian users were developed at Samsung R&D Institute, Bangalore.

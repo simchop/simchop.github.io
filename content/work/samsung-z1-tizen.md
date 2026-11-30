@@ -51,4 +51,7 @@ I worked alongside design, engineering and management teams for cross-functional
 - **Shipped:** the Samsung Z1 and Tizen OS launched in India, Bangladesh and Sri Lanka. The project won the **Samsung Excellence Award for Outstanding Project of the Year (2015)**.
 - **Samsung Fold:** I combined market research, intercept surveys, interviews and diary studies to help define the positioning for the Fold technology and prototype.
 - **Press:** [Samsung Unveils the Samsung Z1, the First Tizen Powered Smartphone for Indian Consumers](https://news.samsung.com/in/samsung-unveils-the-samsung-z1-the-first-tizen-powered-smartphone-for-indian-consumers), Samsung Newsroom India, January 2015
+- **Press:** [Samsung Z1 Makes Strong Statement in Indian Market](https://news.samsung.com/global/samsung-z1-makes-strong-statement-in-indian-market), Samsung Global Newsroom, February 2015
+- **Press:** [Tizen-running Samsung Z1 now available in Bangladesh](https://www.gsmarena.com/tizenrunning_samsung_z1_now_available_in_bangladesh-news-11097.php), GSMArena, February 2015
+- **Press:** [Samsung Z1, first Tizen-powered smartphone unveiled for Lankan consumers](https://www.ft.lk/it-telecom-tech/samsung-z1-first-tizen-powered-smartphone-unveiled-for-lankan-consumers/50-426671), Daily FT (Sri Lanka), May 2015
 - **Press:** [Samsung Z1 sales cross 1 million mark; gold variant coming soon](https://www.gsmarena.com/samsung_z1_sales_cross_1_million_mark_gold_variant_coming_soon-news-12832.php), GSMArena, June 2015
