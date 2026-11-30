@@ -1,5 +1,5 @@
 ---
-order: 12
+order: 13
 page_title: Understanding Aural Life Worlds
 short_name: Aural Life Worlds
 description: "Case study: an ethnography of four silver-jewellery artisans at Manek Chowk, mapping their aural landscape, including sounds that do not exist but carry meaning for the group, and turning the findings into physical artefacts."
