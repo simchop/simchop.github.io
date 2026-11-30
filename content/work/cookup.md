@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 5
 page_title: "CookUp: 0→1 platform for indie chefs"
 short_name: CookUp
 description: "Case study: co-founding CookUp and building end-to-end research infrastructure for a platform that turns indie chefs into micro-entrepreneurs, taken to Beta."

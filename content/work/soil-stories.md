@@ -1,5 +1,5 @@
 ---
-order: 8
+order: 9
 draft: true
 page_title: "Soil Stories: LLM narratives from sensor data"
 short_name: Soil Stories

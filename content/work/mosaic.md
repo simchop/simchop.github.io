@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 7
 page_title: "MoSaIC: More-than-Human Smart Cities"
 short_name: MoSaIC
 description: "Case study: leading research for service-design and policy decisions across government, industry and third-sector partners on MoSaIC, a £1.6M UKRI project with DEFRA and Arup."
