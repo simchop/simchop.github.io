@@ -17,6 +17,25 @@ meta:
     value: Indie chefs (creators and sellers) and the customers buying from them
   - label: Stage reached
     value: Beta
+images:
+  - src: cookup-landing.jpg
+    alt: "CookUp landing page headed From my kitchen to yours, with portraits of chefs in their kitchens"
+    caption: "The CookUp landing page: a community of food enthusiasts who can teach, learn and share their food stories."
+  - src: cookup-classes.jpg
+    alt: "A chef's My classes screen showing an active class, The art of making Goan Prawn Balchao, with date, time, skill level and price"
+    caption: "A chef's class dashboard: manage participants, promote, prepare for and edit a class."
+  - src: cookup-video-class.jpg
+    alt: "Live video class interface with a grid of participants' kitchens and the recipe steps and ingredients beside it"
+    caption: The live video class, with the recipe steps alongside.
+  - src: cookup-chef-profile.jpg
+    alt: "Onboarding screen titled Share Your Cooking Experience With Us, asking for a favourite dish, chefs followed and what inspires you to cook"
+    caption: Chef onboarding that captures their cooking story.
+  - src: cookup-promote.jpg
+    alt: "Screen titled Promote your class on Social media, with a grid of ready-made social media posts"
+    caption: Ready-made social media posts to help chefs promote their classes.
+  - src: cookup-photo-guide.jpg
+    alt: "Dialog titled How to choose great photos for your experience, with tips on people, composition and technical requirements"
+    caption: Guidance for chefs on choosing photos for their class.
 hero_quote:
   - What does an independent chef need before they can run a small food business from their own kitchen?
   - How does a small founding team keep learning from users with every release?
@@ -58,3 +77,12 @@ My co-founders and the design, management and engineering team, plus the chefs a
 
 ![An illustrated recipe page from the Community (un)cookbook](uncookbook-1.jpg "Earlier work: the Community (un)cookbook, recipes from a Facebook food community started with friends after a food residency at Khoj, New Delhi.")
 ![A second illustrated recipe page from the Community (un)cookbook](uncookbook-2.jpg "Earlier work: another page from the Community (un)cookbook.")
+
+## Food photography
+
+![A bowl of bibimbap with a fried egg, sesame seeds and chopsticks](cookup-food-bibimbap.jpg)
+![A baked pancake topped with strawberries and blueberries dusted with sugar](cookup-food-berries.jpg)
+![Ribbons of fresh pasta with green pesto and nasturtium flowers](cookup-food-pasta.jpg)
+![Two hands holding a plate of paratha with butter, saag and onions](cookup-food-paratha.jpg)
+![A rustic galette filled with caramelised fruit on a red plate](cookup-food-galette.jpg)
+![Turkish eggs with chilli butter and herbs in a bowl](cookup-food-eggs.jpg)
