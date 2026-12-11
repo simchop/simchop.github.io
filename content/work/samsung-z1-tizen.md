@@ -17,6 +17,17 @@ meta:
     value: Samsung Z1 & Tizen OS, Samsung Fold
   - label: Recognition
     value: Samsung Excellence Award, Outstanding Project of the Year 2015 (Tizen Kiran / Samsung Z1)
+images:
+  - src: samsung-z1-phone.jpg
+    alt: "A white Samsung Z1 whose home screen shows shortcuts to Indian services including redBus, OLX, Flipkart, Myntra and Rediff"
+    caption: "The Samsung Z1 running Tizen, with shortcuts to Indian services on its home screen. Photo: [Kārlis Dambrāns](https://www.flickr.com/photos/65265630@N03/16104174213), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)."
+  - src: samsung-z1-display.jpg
+    alt: "A Samsung Z1 on a display stand beside a card listing its design, camera, connectivity, performance and security features"
+    caption: "The Samsung Z1 on display. Photo: [Kārlis Dambrāns](https://www.flickr.com/photos/65265630@N03/16536703310), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)."
+  - src: tizen-home-screen.jpg
+    alt: "Diagram of Tizen's screen layers, from notification panel and lock screen down to the home screen, beside a home screen with a grid of app icons"
+    caption: "How Tizen's home screen sits beneath its other layers. Image: [Tizen.org](https://commons.wikimedia.org/wiki/File:Tizen_home_screen.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    fit: contain
 hero_quote:
   - What does a first smartphone need to do for people in India, Bangladesh and Sri Lanka?
 methods:

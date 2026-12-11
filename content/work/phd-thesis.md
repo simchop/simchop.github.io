@@ -22,6 +22,7 @@ images:
   - src: phd-backlane-future.jpg
     alt: "Illustration of a Newcastle back lane reimagined as a shared food-growing space, with planters, greenhouses, solar roofs and labelled future scenarios"
     caption: A place-based speculative trope used on the situated speculative walks, imagining a back lane as a shared growing space.
+    fit: contain
   - src: phd-board-game.jpg
     alt: "Colourful winding board-game path through lands named Brexit, Climate Change, Biodiversity, Robotic Farmers, Food Sharing and Concrete"
     caption: The board game of speculative future lands, designed for Workshop 3.

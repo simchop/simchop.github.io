@@ -15,6 +15,10 @@ meta:
     value: Senior UX Researcher. I defined and led UX research processes across multiple projects
   - label: Products
     value: Bixby voice assistant, house robots, car assistant
+images:
+  - src: bixby-galaxy-s8.jpg
+    alt: "A hand holding a Samsung Galaxy S8 showing the Hello Bixby welcome screen"
+    caption: "Bixby's welcome screen on the Galaxy S8, 2017. Photo: [Kārlis Dambrāns](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S8_Bixby.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), resized."
 hero_quote:
   - When will people trust an AI assistant enough to let it act on their behalf?
 methods:
