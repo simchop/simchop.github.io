@@ -16,6 +16,9 @@ meta:
   - label: Products
     value: Bixby voice assistant, house robots, car assistant
 images:
+  - src: bixby-galaxy-s8-plus.jpg
+    alt: "A hand holding a Samsung Galaxy S8+ showing its home screen, against a green lawn"
+    caption: "The Galaxy S8+, one of the first phones with Bixby, 2017. Photo: [Andri Koolme](https://www.flickr.com/photos/125858571@N04/35220142705), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)."
   - src: bixby-galaxy-s8.jpg
     alt: "A hand holding a Samsung Galaxy S8 showing the Hello Bixby welcome screen"
     caption: "Bixby's welcome screen on the Galaxy S8, 2017. Photo: [Kārlis Dambrāns](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S8_Bixby.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), resized."
