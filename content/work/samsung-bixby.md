@@ -16,6 +16,9 @@ meta:
   - label: Products
     value: Bixby voice assistant, house robots, car assistant
 images:
+  - src: bixby-logo-tile.jpg
+    alt: "The Bixby logo"
+    caption: "Bixby, Samsung's voice assistant, launched in 2017. Logo: Samsung, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BIXBY-LOGO.png)."
   - src: bixby-galaxy-s8-plus.jpg
     alt: "A hand holding a Samsung Galaxy S8+ showing its home screen, against a green lawn"
     caption: "The Galaxy S8+, one of the first phones with Bixby, 2017. Photo: [Andri Koolme](https://www.flickr.com/photos/125858571@N04/35220142705), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)."
